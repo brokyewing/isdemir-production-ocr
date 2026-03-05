@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import ProductManagement from './ProductManagement';
+import OcrView from './OcrView';
 import { dashboardService } from '../../services/dashboardService';
 import { productService } from '../../services/productService';
 import './AdminDashboard.css';
@@ -28,6 +29,12 @@ const AdminDashboard = () => {
                             active={location.pathname === '/admin/products'}
                         />
                         <MenuItem
+                            to="/admin/ocr"
+                            icon="📸"
+                            text="Görüntüden Ekle (OCR)"
+                            active={location.pathname === '/admin/ocr'}
+                        />
+                        <MenuItem
                             to="/admin/inventory"
                             icon="📋"
                             text="Envanter"
@@ -48,6 +55,7 @@ const AdminDashboard = () => {
                 <Routes>
                     <Route index element={<DashboardHome />} />
                     <Route path="products" element={<ProductManagement />} />
+                    <Route path="ocr" element={<OcrView />} />
                     <Route path="inventory" element={<Inventory />} />
                     <Route path="categories" element={<Categories />} />
                 </Routes>

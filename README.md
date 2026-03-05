@@ -94,3 +94,5 @@ Dashboard (`/dashboard`)
 
 ---
 Yalnızca backend için ayrıntılı dokümantasyon: `BACKEND_README.md`.
+
+# isdemir-production-ocr

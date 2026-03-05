@@ -1,49 +1,41 @@
-# --- OS / genel ---
+# =========================
+# Spring Boot (stok)
+# =========================
+stok/target/
+stok/bin/
+stok/*.iml
+stok/.idea/
+stok/.project
+stok/.classpath
+stok/.settings/
+stok/.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# React (stok-frontend)
+# =========================
+stok-frontend/node_modules/
+stok-frontend/build/
+stok-frontend/.env.local
+stok-frontend/.env.development.local
+stok-frontend/.env.test.local
+stok-frontend/.env.production.local
+stok-frontend/npm-debug.log*
+stok-frontend/yarn-debug.log*
+stok-frontend/yarn-error.log*
+stok-frontend/.eslintcache
+
+# =========================
+# Python & OCR Module
+# =========================
+ocr/__pycache__/
+ocr/uploads/
+ocr/*.pt
+ocr/*.yaml
+ocr/.ipynb_checkpoints/
+
+# =========================
+# Genel OS Dosyaları
+# =========================
 .DS_Store
 Thumbs.db
-
-# --- IDE ---
-.idea/
-*.iml
-*.ipr
-*.iws
-.vscode/
-
-# --- Java / Maven / Spring ---
-**/target/
-pom.xml.tag
-pom.xml.releaseBackup
-pom.xml.versionsBackup
-pom.xml.next
-release.properties
-dependency-reduced-pom.xml
-buildNumber.properties
-.mvn/timing.properties
-
-# Maven wrapper JAR'ını İZİN VER (commit edilecek)
-!.mvn/wrapper/maven-wrapper.jar
-
-# --- Node / React ---
-**/node_modules/
-**/build/
-**/dist/
-**/.cache/
-**/coverage/
-npm-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# --- Env / gizli ---
-*.env
-*.env.*
-!.env.example
-**/.env
-**/.env.*
-
-# --- Loglar ---
 *.log
-**/logs/
-spring.log
-
-# --- Diğer yaygın çıktılar ---
-out/
