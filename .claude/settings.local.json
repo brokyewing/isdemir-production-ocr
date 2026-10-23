@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wmic process:*)",
+      "Bash(docker exec *)",
+      "Bash(docker start *)",
+      "Bash(npx vite *)",
+      "Bash(netstat -aon)",
+      "Bash(findstr \":8080\")",
+      "Bash(findstr \"LISTEN\")",
+      "Bash(findstr \":3000\\\\|:3001\")",
+      "Bash(findstr \"300\")"
+    ]
+  }
+}

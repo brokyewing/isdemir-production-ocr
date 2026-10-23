@@ -13,7 +13,6 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/ocr")
-@CrossOrigin(origins = "http://localhost:3000") // React frontend port
 public class OcrController {
 
     private final OcrService ocrService;
@@ -26,16 +25,16 @@ public class OcrController {
     @PostMapping("/process")
     public ResponseEntity<?> processImage(@RequestParam("image") MultipartFile imageFile) {
         Map<String, Object> response = new HashMap<>();
-        
+
         try {
             List<String> detectedNumbers = ocrService.processImage(imageFile);
-            
+
             response.put("success", true);
             response.put("detectedNumbers", detectedNumbers);
             response.put("message", "Görsel başarıyla işlendi.");
-            
+
             return ResponseEntity.ok(response);
-            
+
         } catch (Exception e) {
             response.put("success", false);
             response.put("error", e.getMessage());
