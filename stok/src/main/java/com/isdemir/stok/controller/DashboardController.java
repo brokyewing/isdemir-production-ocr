@@ -28,4 +28,9 @@ public class DashboardController {
     public Double getTotalStockValue() {
         return dashboardService.getTotalStockValue();
     }
+
+    @GetMapping("/health")
+    public Map<String, Object> health() {
+        return Map.of("status", "ok", "service", "isdemir-slab-tracking");
+    }
 }

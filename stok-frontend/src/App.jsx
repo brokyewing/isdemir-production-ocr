@@ -6,6 +6,7 @@ import { AppLayout } from './components/layout/AppLayout'
 import Login from './components/auth/Login.jsx'
 import AdminRoutes from './components/admin/AdminRoutes'
 import UserDashboard from './components/user/UserDashboard.jsx'
+import { APP_BASE_PATH } from './services/api'
 
 const AppContent = () => {
   const { isAuthenticated, isAdmin, loading } = useAuth()
@@ -13,7 +14,7 @@ const AppContent = () => {
   if (loading) return null
 
   return (
-    <Router>
+    <Router basename={APP_BASE_PATH || undefined}>
       <Routes>
         {/* Login */}
         <Route

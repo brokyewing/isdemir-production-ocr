@@ -19,11 +19,16 @@ const adminNavItems = [
   { to: "/admin/categories", icon: Tags, label: "Kategoriler" },
 ]
 
+const userNavItems = [
+  { to: "/user", icon: Package, label: "Ürünler" },
+]
+
 export function Header() {
   const { user, userRole, logout, isAdmin } = useAuth()
   const { theme, setTheme } = useTheme()
   const [mobileOpen, setMobileOpen] = useState(false)
   const location = useLocation()
+  const navItems = isAdmin ? adminNavItems : userNavItems
 
   const toggleTheme = () => {
     setTheme(theme === "dark" ? "light" : "dark")
@@ -91,7 +96,7 @@ export function Header() {
               </div>
             </div>
             <nav className="space-y-1">
-              {adminNavItems.map((item) => {
+              {navItems.map((item) => {
                 const isActive = item.to === "/admin"
                   ? location.pathname === "/admin"
                   : location.pathname.startsWith(item.to) && item.to !== "/admin"
